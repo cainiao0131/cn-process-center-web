@@ -1,0 +1,58 @@
+{
+  "name": "cn-bpmn-modeler-vue-playground",
+  "private": true,
+  "version": "0.0.0",
+  "license": "GPL-2.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "types": "vue-tsc --noEmit",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "cn-bpmn-modeler-vue": "workspace:*",
+    "vue": "*",
+    "@vueuse/core": "*",
+    "@ant-design/icons-vue": "^7.0.1",
+    "ant-design-vue": "^4.2.6",
+    "axios": "^1.4.0",
+    "pinia": "^2.1.7",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "vite": "*",
+    "vite-plugin-compression": "*",
+    "vite-plugin-eslint": "*",
+    "vite-plugin-vue-devtools": "*",
+    "vue-tsc": "*",
+    "eslint": "*",
+    "eslint-plugin-prettier": "*",
+    "eslint-plugin-vue": "*",
+    "lint-staged": "*",
+    "@commitlint/cli": "*",
+    "@commitlint/config-conventional": "*",
+    "@types/node": "*",
+    "@vitejs/plugin-vue": "*",
+    "@vitejs/plugin-vue-jsx": "*",
+    "@vue/eslint-config-prettier": "*",
+    "@vue/eslint-config-typescript": "*",
+    "prettier": "*",
+    "typescript": "*",
+    "less": "*",
+    "rollup-plugin-visualizer": "*",
+    "unplugin-auto-import": "*",
+    "unplugin-vue-components": "*"
+  },
+  "lint-staged": {
+    "src/**/*.{js,ts,tsx,jsx,vue}": [
+      "pnpm lint",
+      "prettier --write"
+    ],
+    "src/**/*.{css,less,scss}": [
+      "prettier --write"
+    ],
+    "src/**/*.{md,json}": [
+      "prettier --write"
+    ]
+  }
+}

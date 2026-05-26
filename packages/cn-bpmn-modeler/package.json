@@ -1,0 +1,66 @@
+{
+  "name": "cn-bpmn-modeler-vue",
+  "version": "1.0.7",
+  "main": "index.ts",
+  "module": "index.ts",
+  "sideEffects": false,
+  "license": "GPL-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://gitee.com/MCaiNiaoM/cn-bpmn-modeler-vue.git"
+  },
+  "bugs": {
+    "url": "https://gitee.com/MCaiNiaoM/cn-bpmn-modeler-vue/issues"
+  },
+  "homepage": "https://gitee.com/MCaiNiaoM/cn-bpmn-modeler-vue/blob/main/README.md",
+  "scripts": {
+    "build": "rimraf dist && rollup -c rollup.config.mjs",
+    "dev:e2e": "vite --config e2e/vite.config.mjs",
+    "test:types": "tsc --build tsconfig.json",
+    "test:dts": "tsc -p ./test-dts/tsconfig.json",
+    "test": "pnpm run test:types && pnpm run test:unit && pnpm run build && pnpm run build:dts && pnpm run test:e2e"
+  },
+  "dependencies": {
+    "@vueuse/core": "*",
+    "bpmn-js": "*",
+    "cn-bpmn-modeler-vue": "file:",
+    "diagram-js": "*",
+    "vue": "*"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "*",
+    "@commitlint/config-conventional": "*",
+    "@types/node": "*",
+    "@vitejs/plugin-vue": "*",
+    "@vitejs/plugin-vue-jsx": "*",
+    "@vue/eslint-config-prettier": "*",
+    "@vue/eslint-config-typescript": "*",
+    "eslint": "*",
+    "eslint-plugin-prettier": "*",
+    "eslint-plugin-vue": "*",
+    "less": "*",
+    "lint-staged": "*",
+    "prettier": "*",
+    "rollup-plugin-visualizer": "*",
+    "typescript": "*",
+    "unplugin-auto-import": "*",
+    "unplugin-vue-components": "*",
+    "vite": "*",
+    "vite-plugin-compression": "*",
+    "vite-plugin-eslint": "*",
+    "vite-plugin-vue-devtools": "*",
+    "vue-tsc": "*"
+  },
+  "lint-staged": {
+    "src/**/*.{js,ts,tsx,jsx,vue}": [
+      "pnpm lint",
+      "prettier --write"
+    ],
+    "src/**/*.{css,less,scss}": [
+      "prettier --write"
+    ],
+    "src/**/*.{md,json}": [
+      "prettier --write"
+    ]
+  }
+}
